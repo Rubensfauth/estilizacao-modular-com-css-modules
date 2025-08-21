@@ -1,0 +1,30 @@
+.button {
+  padding: 12px 28px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: background 0.2s, box-shadow 0.2s;
+  cursor: pointer;
+  border: none;
+  outline: none;
+  box-shadow: 0 2px 8px #0001;
+}
+
+.primary {
+  background: #2ecc40;
+  color: #fff;
+}
+
+.primary:hover {
+  background: #27ae38;
+}
+
+.secondary {
+  background: #e9ecef;
+  color: #222;
+  border: 1px solid #b2bec3;
+}
+
+.secondary:hover {
+  background: #dfe6e9;
+}
